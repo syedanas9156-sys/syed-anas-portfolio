@@ -1,6 +1,6 @@
-# Syed Anas — Portfolio website
+# TaraTech Solutions — Company website
 
-A responsive, static portfolio website for an independent software developer.
+A responsive, static company website for TaraTech Solutions.
 
 ## Preview locally
 1. Extract this folder.
