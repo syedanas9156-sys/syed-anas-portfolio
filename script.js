@@ -12,12 +12,18 @@ document.getElementById("year").textContent = new Date().getFullYear();
 document.getElementById("contactForm").addEventListener("submit", event => {
   event.preventDefault();
   const data = new FormData(event.currentTarget);
-  const subject = encodeURIComponent("Project enquiry: " + data.get("service"));
-  const body = encodeURIComponent(
-    "Name: " + data.get("name") + "\n" +
-    "Business email: " + data.get("email") + "\n" +
-    "Service: " + data.get("service") + "\n\n" +
-    "Project details:\n" + data.get("message")
-  );
-  window.location.href = "mailto:?subject=" + subject + "&body=" + body;
+  const message = [
+    "Hello TaraTech Solutions,",
+    "",
+    "I would like to enquire about your services.",
+    "",
+    "Name: " + data.get("name"),
+    "Email: " + data.get("email"),
+    "Service: " + data.get("service"),
+    "",
+    "Project details:",
+    data.get("message")
+  ].join("\n");
+  const whatsappUrl = "https://wa.me/919975091997?text=" + encodeURIComponent(message);
+  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 });
