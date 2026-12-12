@@ -19,5 +19,5 @@ document.getElementById("contactForm").addEventListener("submit", event => {
     "Service: " + data.get("service") + "\n\n" +
     "Project details:\n" + data.get("message")
   );
-  window.location.href = "mailto:syedanas042002@gmail.com?subject=" + subject + "&body=" + body;
+  window.location.href = "mailto:?subject=" + subject + "&body=" + body;
 });
